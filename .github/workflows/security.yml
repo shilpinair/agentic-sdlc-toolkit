@@ -1,0 +1,33 @@
+name: Security
+on:
+  push:
+  pull_request:
+  schedule:
+    - cron: "0 6 * * 1"  # weekly, Mondays 06:00 UTC
+permissions:
+  contents: read
+  security-events: write
+jobs:
+  codeql:
+    name: CodeQL static analysis
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: github/codeql-action/init@v3
+        with:
+          languages: python
+      - uses: github/codeql-action/analyze@v3
+  dependency-audit:
+    name: Dependency vulnerability audit
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Audit installed dependencies
+        run: |
+          # Zero runtime dependencies; audit the environment anyway so a
+          # future dependency can't sneak in unaudited.
+          pip install -e . pip-audit
+          pip-audit --skip-editable

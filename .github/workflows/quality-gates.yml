@@ -1,0 +1,34 @@
+name: Quality gates
+on: [push, pull_request]
+jobs:
+  gates:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.10", "3.11", "3.12", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Install toolkit
+        run: pip install .
+      - name: Run unit tests
+        run: python -m unittest discover -s tests -v
+      - name: Coverage gate (95% minimum)
+        if: matrix.python-version == '3.12'
+        run: |
+          pip install coverage
+          coverage run --source=src/agentic_sdlc -m unittest discover -s tests
+          coverage report --fail-under=95
+      - name: Example project passes its gates
+        run: |
+          sdlc plan examples/supplier-onboarding/spec.md --out /tmp/plan
+          sdlc check examples/supplier-onboarding/spec.md --plan /tmp/plan \
+            --approvals examples/supplier-onboarding/approvals.json \
+            --policy examples/supplier-onboarding/policy.json --tier standard
+      - name: Semantic checker eval (regression guard)
+        run: python evals/run_eval.py
+      - name: Sample product runs end to end
+        run: python examples/supplier-onboarding/app/demo.py

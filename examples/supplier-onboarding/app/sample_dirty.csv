@@ -1,0 +1,5 @@
+sku,product_name,price,unit
+APL-001,Gala Apples 40lb Case,32.50,case
+APL-001,Duplicate Apples,not-a-price,box
+,No SKU Product,-3,each
+MLK-002,,4.25,each

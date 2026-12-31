@@ -1,0 +1,24 @@
+{"text": "The portal shall validate an uploaded price-list file within 10 seconds", "smell": false}
+{"text": "The system must reject invalid credentials after 5 failed attempts", "smell": false}
+{"text": "The API shall return p95 latency under 200 ms at 100 requests per second", "smell": false}
+{"text": "The portal shall email the supplier a decision within 5 minutes", "smell": false}
+{"text": "The service must retain audit logs for 7 years", "smell": false}
+{"text": "The system shall auto-certify submissions passing 100% of schema checks", "smell": false}
+{"text": "The dashboard must refresh metrics every 60 seconds", "smell": false}
+{"text": "The importer shall report every validation error with row and column", "smell": false}
+{"text": "Make the onboarding experience seamless and delightful", "smell": true}
+{"text": "The system should handle errors appropriately", "smell": true}
+{"text": "It should be fast and easy to use", "smell": true}
+{"text": "Support various file formats and integrations", "smell": true}
+{"text": "The platform will ensure data quality and provide insights and enable collaboration and manage workflows", "smell": true}
+{"text": "Errors are handled gracefully by the system", "smell": true}
+{"text": "They need a reasonable response time for users", "smell": true}
+{"text": "The tool shall provide adequate reporting capabilities", "smell": true}
+{"text": "Improve performance and scalability across the platform", "smell": true}
+{"text": "The system shall manage user accounts", "smell": true}
+{"text": "The system shall support CSV and JSON uploads up to 10 MB", "smell": false}
+{"text": "The scheduler must run the reconciliation job at 02:00 UTC daily", "smell": false}
+{"text": "Users can manage their notification preferences", "smell": true}
+{"text": "The report is generated nightly and sent to stakeholders", "smell": true}
+{"text": "The system must provide a response to user requests", "smell": true}
+{"text": "This should work for all our customers", "smell": true}

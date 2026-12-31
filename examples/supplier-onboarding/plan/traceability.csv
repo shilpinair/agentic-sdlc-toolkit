@@ -1,0 +1,7 @@
+requirement_id,requirement,test_cases,issue
+REQ-001,"The portal shall let a supplier create an account with email and password authentication","TC-REQ-001;TC-REQ-001-NEG",[REQ-001]
+REQ-002,"The portal shall validate an uploaded price-list file against the published schema and report every error with row and column within 10 seconds","TC-REQ-002;TC-REQ-002-NEG",[REQ-002]
+REQ-003,"The portal shall auto-certify a submission that passes 100% of schema and business-rule checks","TC-REQ-003;TC-REQ-003-NEG",[REQ-003]
+REQ-004,"The portal shall route a failed submission to a human reviewer with an agent-generated summary of the top 5 blocking errors","TC-REQ-004;TC-REQ-004-NEG",[REQ-004]
+REQ-005,"The portal shall keep an audit trail of every agent decision and human approval for 7 years","TC-REQ-005;TC-REQ-005-NEG",[REQ-005]
+REQ-006,"The portal shall notify the supplier by email within 5 minutes of a certification decision","TC-REQ-006;TC-REQ-006-NEG",[REQ-006]

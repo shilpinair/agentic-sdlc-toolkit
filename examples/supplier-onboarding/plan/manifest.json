@@ -1,0 +1,17 @@
+{
+  "spec_sha256": "e25326c35636a3aaa317fc241a36ac1dc59dc0fc2af0b9687567f391c1587767",
+  "artifacts": {
+    "architecture.md": "6978185cd43db840a87ada37851a20929d7addc2aef0d7aaaa0dd8eb0155f0ba",
+    "e2e-test-plan.md": "3f8625bccc58b78f728632a3aef5bd8c16c77bf8a373b3d595654d0c7c9f7e00",
+    "integration-test-plan.md": "524512a21e0854acedccdf8d9cd90f0fb8eba71f995a6e076a0db6f95d19d2fe",
+    "issues.json": "7be699c6543c9e7e43df70f1108d50dc444c20e789c4b78ab2e3d42f2d233303",
+    "issues.md": "ddfdd207165a7ba5ee310543bfdb0bf8e2f047fd0b0195c01f9aedd521bb92ca",
+    "nonfunctional-test-plan.md": "47a5886d38929e554e85cbb4136f47b2c3cf0f0aff3c4b891e9f29a55557fdf0",
+    "release-checklist.md": "30c49ea71569eab0c33cc979c5aad40aa45a55d60c3b2898c0b8b3010ff5afba",
+    "security-checklist.md": "adf30429f2a562a0434b2d68c7eedac44493c8b530f0ec7a757a95d0144196ea",
+    "test-plan.md": "0cbe49014efeef04361f6e9d24ab25afc862173feabc8c1f174c113bf9fb1d49",
+    "traceability.csv": "02215f969c9e437be3c52649cadb764978ed806f8bf08cc61d69ebc6249a160c",
+    "unit-test-plan.md": "94c9d1a2f5bc9af3b4814a053d2dc2b98f69566a73606781649b51401ef16dca",
+    "user-flow.md": "a93005c3509919bed96f7a8530004c076d4a547264923e6363017360539031bd"
+  }
+}

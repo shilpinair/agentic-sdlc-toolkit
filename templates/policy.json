@@ -1,0 +1,50 @@
+{
+  "tiers": {
+    "low": {
+      "required_approvals": [
+        "spec",
+        "release"
+      ],
+      "max_approval_days": 90,
+      "max_waiver_days": 90,
+      "require_provenance": false,
+      "semantic_mode": "advisory"
+    },
+    "standard": {
+      "required_approvals": [
+        "spec",
+        "architecture",
+        "security",
+        "release"
+      ],
+      "max_approval_days": 30,
+      "max_waiver_days": 30,
+      "require_provenance": false,
+      "semantic_mode": "advisory"
+    },
+    "high": {
+      "required_approvals": [
+        "spec",
+        "architecture",
+        "security",
+        "release"
+      ],
+      "max_approval_days": 14,
+      "max_waiver_days": 14,
+      "require_provenance": true,
+      "semantic_mode": "blocking"
+    },
+    "critical": {
+      "required_approvals": [
+        "spec",
+        "architecture",
+        "security",
+        "release"
+      ],
+      "max_approval_days": 7,
+      "max_waiver_days": 0,
+      "require_provenance": true,
+      "semantic_mode": "blocking"
+    }
+  }
+}

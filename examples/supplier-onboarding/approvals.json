@@ -1,0 +1,48 @@
+{
+  "approvals": {
+    "spec": {
+      "approver": "Example Approver",
+      "at": "2026-12-31T11:00:41+00:00",
+      "expires_at": "2027-12-31T11:00:41+00:00",
+      "spec_sha256": "e25326c35636a3aaa317fc241a36ac1dc59dc0fc2af0b9687567f391c1587767",
+      "note": "Illustrative only"
+    },
+    "architecture": {
+      "approver": "Example Approver",
+      "at": "2026-12-31T11:00:41+00:00",
+      "expires_at": "2027-12-31T11:00:41+00:00",
+      "spec_sha256": "e25326c35636a3aaa317fc241a36ac1dc59dc0fc2af0b9687567f391c1587767",
+      "note": "Illustrative only"
+    },
+    "security": {
+      "approver": "Example Approver",
+      "at": "2026-12-31T11:00:41+00:00",
+      "expires_at": "2027-12-31T11:00:41+00:00",
+      "spec_sha256": "e25326c35636a3aaa317fc241a36ac1dc59dc0fc2af0b9687567f391c1587767",
+      "note": "Illustrative only"
+    },
+    "release": {
+      "approver": "Example Approver",
+      "at": "2026-12-31T11:00:41+00:00",
+      "expires_at": "2027-12-31T11:00:41+00:00",
+      "spec_sha256": "e25326c35636a3aaa317fc241a36ac1dc59dc0fc2af0b9687567f391c1587767",
+      "note": "Illustrative only"
+    }
+  },
+  "waivers": {},
+  "provenance": [
+    {
+      "agent": "example-agent",
+      "model": "illustrative",
+      "prompt_version": "v1",
+      "tools": [
+        "editor",
+        "tests"
+      ],
+      "cost_usd": 0.0,
+      "requirement": "",
+      "spec_sha256": "e25326c35636a3aaa317fc241a36ac1dc59dc0fc2af0b9687567f391c1587767",
+      "at": "2026-12-31T11:03:35+00:00"
+    }
+  ]
+}

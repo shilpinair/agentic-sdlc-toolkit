@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agentic-sdlc-toolkit"
+version = "0.3.0"
+description = "Spec-based, agent-assisted SDLC with deterministic quality gates and human approval checkpoints"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Shilpi Nair" }]
+keywords = ["agentic-ai", "sdlc", "quality-gates", "spec-driven-development", "llm"]
+classifiers = [
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Software Development :: Quality Assurance",
+]
+
+[project.urls]
+Homepage = "https://github.com/shilpinair/agentic-sdlc-toolkit"
+Issues = "https://github.com/shilpinair/agentic-sdlc-toolkit/issues"
+
+[project.scripts]
+sdlc = "agentic_sdlc.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[project.optional-dependencies]
+dev = ["coverage>=7"]
+
+[tool.coverage.run]
+source = ["src/agentic_sdlc"]
+
+[tool.coverage.report]
+fail_under = 95
+show_missing = true

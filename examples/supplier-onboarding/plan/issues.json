@@ -1,0 +1,50 @@
+[
+  {
+    "id": "REQ-001",
+    "title": "The portal shall let a supplier create an account with email and password authentication",
+    "labels": [
+      "spec-driven",
+      "needs-human-review"
+    ]
+  },
+  {
+    "id": "REQ-002",
+    "title": "The portal shall validate an uploaded price-list file against the published schema and report every error with row and column within 10 seconds",
+    "labels": [
+      "spec-driven",
+      "needs-human-review"
+    ]
+  },
+  {
+    "id": "REQ-003",
+    "title": "The portal shall auto-certify a submission that passes 100% of schema and business-rule checks",
+    "labels": [
+      "spec-driven",
+      "needs-human-review"
+    ]
+  },
+  {
+    "id": "REQ-004",
+    "title": "The portal shall route a failed submission to a human reviewer with an agent-generated summary of the top 5 blocking errors",
+    "labels": [
+      "spec-driven",
+      "needs-human-review"
+    ]
+  },
+  {
+    "id": "REQ-005",
+    "title": "The portal shall keep an audit trail of every agent decision and human approval for 7 years",
+    "labels": [
+      "spec-driven",
+      "needs-human-review"
+    ]
+  },
+  {
+    "id": "REQ-006",
+    "title": "The portal shall notify the supplier by email within 5 minutes of a certification decision",
+    "labels": [
+      "spec-driven",
+      "needs-human-review"
+    ]
+  }
+]
